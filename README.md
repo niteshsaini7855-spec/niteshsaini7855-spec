@@ -1,4 +1,65 @@
 
+<div align="center">
+
+<img src="profile.webp" width="170" height="170" style="border-radius:50%; object-fit:cover;" />
+
+<h1>Nitesh Saini</h1>
+
+<h3>Full Stack Developer</h3>
+
+<p>
+Building Modern Web Applications | Creative Problem Solver
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;React+%7C+JavaScript+%7C+Java;Turning+Ideas+Into+Reality" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm **Nitesh Saini**, a passionate Full Stack Developer.
+
+- 💻 Interested in Web Development.
+- 🚀 Building modern and responsive applications.
+- 🌱 Continuously learning new technologies.
+- 🎯 Focused on clean code and problem solving.
+
+## 🛠️ My Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,java,python,git,github,vscode&theme=dark" />
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=niteshsaini7855-spec&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshsaini7855-spec&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=niteshsaini7855-spec&theme=tokyonight&hide_border=true" width="80%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Amazing Together! 💙
+
+</div>
+
 <!-- ========== HERO SECTION ========== -->
 
 <div align="center">
