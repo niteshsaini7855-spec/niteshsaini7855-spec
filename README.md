@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-<img src="profile.webp.jpeg" width="235" alt="Nitesh Saini profile photo" />
+<img src="nitesh-avatar.jpg" width="235" alt="Nitesh Saini circular profile photo" />
 </td>
 <td width="70%" align="left" valign="middle">
 
