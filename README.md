@@ -32,10 +32,10 @@
 <div align="center">
 
 <a href="https://github.com/niteshsaini7855-spec">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=niteshsaini7855-spec&show_icons=true&bg_color=060d24&title_color=d4af37&icon_color=00e5ff&text_color=f8fafc&border_color=1e40af&border_radius=12" alt="Nitesh Saini GitHub Stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=niteshsaini7855-spec&show_icons=true&bg_color=060d24&title_color=d4af37&icon_color=00e5ff&text_color=f8fafc&border_color=1e40af&border_radius=12" alt="Nitesh Saini GitHub Stats" />
 </a>
 <a href="https://github.com/niteshsaini7855-spec">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niteshsaini7855-spec&layout=compact&bg_color=060d24&title_color=d4af37&text_color=f8fafc&border_color=1e40af&border_radius=12" alt="Top Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=niteshsaini7855-spec&layout=compact&bg_color=060d24&title_color=d4af37&text_color=f8fafc&border_color=1e40af&border_radius=12" alt="Top Languages" />
 </a>
 
 <br/><br/>
@@ -54,7 +54,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=niteshsaini7855-spec&bg_color=060d24&color=f8fafc&line=00e5ff&point=d4af37&area=true&area_color=0f2557&hide_border=true&custom_title=Contribution%20Momentum" width="100%" alt="GitHub Contribution Activity Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=niteshsaini7855-spec&bg_color=060d24&color=f8fafc&line=00e5ff&point=d4af37&area=true&area_color=0f2557&hide_border=true&custom_title=Contribution%20Momentum" width="100%" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
