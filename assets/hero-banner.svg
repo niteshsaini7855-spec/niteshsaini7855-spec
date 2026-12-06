@@ -1,5 +1,206 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Nitesh Saini — Full Stack Developer">
-<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#060d24"/><stop offset=".55" stop-color="#102a6b"/><stop offset="1" stop-color="#060d24"/></linearGradient><linearGradient id="g"><stop stop-color="#b8892b"/><stop offset=".5" stop-color="#f3d77a"/><stop offset="1" stop-color="#d4af37"/></linearGradient><linearGradient id="c"><stop stop-color="#d4af37"/><stop offset="1" stop-color="#00e5ff"/></linearGradient></defs>
-<rect width="1200" height="390" rx="24" fill="url(#b)"/><path d="M0 315Q260 170 510 300T1200 210V390H0Z" fill="#06102b" opacity=".65"/><g fill="none" stroke="#d4af37" opacity=".22"><circle cx="1030" cy="185" r="145"/><circle cx="1030" cy="185" r="118"/><path d="M900 185h260M1030 55v260M930 85l200 200M1130 85 930 285"/></g><g fill="none" stroke="#00e5ff" opacity=".35"><path d="M785 90h110l28 28v140h-138zM810 130l35 0m-35 24h70m-70 24h55m-55 24h72" stroke-width="4" stroke-linecap="round"/><path d="M70 330H1130" stroke="url(#c)" stroke-width="2"/></g>
-<text x="78" y="115" font-family="Georgia,serif" font-size="22" letter-spacing="7" fill="#d4af37">DEVELOPER PORTFOLIO</text><text x="76" y="205" font-family="Arial,sans-serif" font-size="70" font-weight="800" fill="#f8fafc">NITESH <tspan fill="#d4af37">SAINI</tspan></text><text x="82" y="258" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="4" fill="#00e5ff">FULL STACK DEVELOPER</text><text x="82" y="302" font-family="Arial,sans-serif" font-size="22" fill="#f8fafc">Building Digital Experiences. Turning Ideas Into Reality.</text><rect x="82" y="337" width="540" height="3" rx="2" fill="url(#c)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Nitesh Saini — Full Stack Developer (MERN Stack &amp; AI/ML Enthusiast)">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04091a" />
+      <stop offset="50%" stop-color="#0b1d4a" />
+      <stop offset="100%" stop-color="#060d24" />
+    </linearGradient>
+
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8892b" />
+      <stop offset="45%" stop-color="#f5dc84" />
+      <stop offset="100%" stop-color="#d4af37" />
+    </linearGradient>
+
+    <linearGradient id="cyanGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#d4af37" />
+    </linearGradient>
+
+    <linearGradient id="borderShimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#1e40af" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.75" />
+    </linearGradient>
+
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10265e" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#07112e" stop-opacity="0.95" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a8a" stroke-width="0.75" stroke-opacity="0.22" />
+    </pattern>
+
+    <clipPath id="bannerClip">
+      <rect width="1200" height="390" rx="24" />
+    </clipPath>
+
+    <style>
+      .spin-slow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinSlow 36s linear infinite;
+      }
+      .spin-rev {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinRev 24s linear infinite;
+      }
+      .pulse-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .trace-flow {
+        stroke-dasharray: 14 146;
+        animation: traceFlow 3.6s linear infinite;
+      }
+      .trace-flow-delay {
+        stroke-dasharray: 12 148;
+        animation: traceFlow 4.4s linear infinite 1.2s;
+      }
+      .border-breathe {
+        animation: borderBreathe 5s ease-in-out infinite;
+      }
+      .cursor-blink {
+        animation: cursorBlink 1.1s steps(2, start) infinite;
+      }
+      .bar-pulse {
+        animation: barPulse 3.5s ease-in-out infinite;
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      @keyframes traceFlow {
+        from { stroke-dashoffset: 160; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes borderBreathe {
+        0%, 100% { stroke-opacity: 0.55; }
+        50% { stroke-opacity: 0.95; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Atmospheric Background -->
+    <rect width="1200" height="390" fill="url(#bgGrad)" />
+    <rect width="1200" height="390" fill="url(#techGrid)" />
+
+    <!-- Ambient Radial Glows -->
+    <circle cx="995" cy="195" r="240" fill="url(#glowCyan)" />
+    <circle cx="240" cy="120" r="210" fill="url(#glowGold)" />
+
+    <!-- Subtle Geometric Wave Layer -->
+    <path d="M 0 330 Q 310 250 620 318 T 1200 255 L 1200 390 L 0 390 Z" fill="#050b1f" fill-opacity="0.6" />
+
+    <!-- Animated Circuit Traces Connecting Typography to Architecture Hub -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 628 135 H 740 L 772 167 H 845" stroke="#1e3a8a" stroke-width="1.5" stroke-opacity="0.7" />
+      <path d="M 628 135 H 740 L 772 167 H 845" stroke="#00e5ff" stroke-width="2" class="trace-flow" />
+
+      <path d="M 650 255 H 750 L 782 223 H 845" stroke="#1e3a8a" stroke-width="1.5" stroke-opacity="0.7" />
+      <path d="M 650 255 H 750 L 782 223 H 845" stroke="#d4af37" stroke-width="2" class="trace-flow-delay" />
+
+      <circle cx="628" cy="135" r="3" fill="#00e5ff" fill-opacity="0.8" />
+      <circle cx="650" cy="255" r="3" fill="#d4af37" fill-opacity="0.8" />
+    </g>
+
+    <!-- Right-Side Concentric Rotating Telemetry Rings -->
+    <g transform="translate(995, 195)">
+      <circle cx="0" cy="0" r="154" fill="none" stroke="#1e3a8a" stroke-width="1" stroke-opacity="0.55" />
+      <circle cx="0" cy="0" r="144" fill="none" stroke="#00e5ff" stroke-width="1.5" stroke-dasharray="18 12 4 12" stroke-opacity="0.45" class="spin-slow" />
+      <circle cx="0" cy="0" r="122" fill="none" stroke="#d4af37" stroke-width="1.4" stroke-dasharray="28 16 6 16" stroke-opacity="0.5" class="spin-rev" />
+      <circle cx="0" cy="0" r="96" fill="none" stroke="#1d4ed8" stroke-width="1" stroke-opacity="0.4" />
+    </g>
+
+    <!-- Floating Glassmorphic Code Card -->
+    <g transform="translate(845, 108)">
+      <rect width="300" height="174" rx="16" fill="url(#cardGlass)" stroke="url(#borderShimmer)" stroke-width="1.4" />
+      <line x1="16" y1="1" x2="284" y2="1" stroke="#f8fafc" stroke-opacity="0.16" stroke-width="1" />
+
+      <!-- Card Window Header -->
+      <rect width="300" height="32" rx="16" fill="#0f2557" fill-opacity="0.55" />
+      <rect y="16" width="300" height="16" fill="#0f2557" fill-opacity="0.55" />
+      <circle cx="20" cy="16" r="4.2" fill="#d4af37" />
+      <circle cx="34" cy="16" r="4.2" fill="#00e5ff" />
+      <circle cx="48" cy="16" r="4.2" fill="#3b82f6" />
+      <text x="150" y="20" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#94a3b8" letter-spacing="0.8">architecture.ts</text>
+
+      <!-- Code Content -->
+      <g font-family="Consolas, 'Courier New', monospace" font-size="12.5">
+        <text x="18" y="56" fill="#d4af37">const <tspan fill="#00e5ff">developer</tspan><tspan fill="#f8fafc"> = {</tspan></text>
+        <text x="28" y="79" fill="#94a3b8">name: <tspan fill="#f8fafc">"Nitesh Saini"</tspan>,</text>
+        <text x="28" y="102" fill="#94a3b8">stack: [<tspan fill="#00e5ff">"MERN"</tspan>, <tspan fill="#d4af37">"AI/ML"</tspan>],</text>
+        <text x="28" y="125" fill="#94a3b8">focus: <tspan fill="#f8fafc">"Clean UX &amp; Scale"</tspan>,</text>
+        <text x="28" y="148" fill="#94a3b8">city: <tspan fill="#f5dc84">"Jaipur, India"</tspan><tspan fill="#00e5ff" class="cursor-blink"> _</tspan></text>
+        <text x="18" y="165" fill="#f8fafc">};</text>
+      </g>
+    </g>
+
+    <!-- Left-Side Executive Identity Content -->
+    <!-- Top Location & Specialization Pill -->
+    <g transform="translate(72, 50)">
+      <rect width="388" height="32" rx="16" fill="#0a173d" stroke="#1e40af" stroke-width="1.2" />
+      <circle cx="20" cy="16" r="4.5" fill="#00e5ff" class="pulse-dot" />
+      <text x="34" y="20.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.8" fill="#e2e8f0">JAIPUR, INDIA  •  MERN &amp; AI/ML ENTHUSIAST</text>
+    </g>
+
+    <!-- Eyebrow Label -->
+    <text x="74" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" letter-spacing="5.5" fill="#d4af37">EXECUTIVE DEVELOPER PROFILE</text>
+
+    <!-- Main Name -->
+    <text x="72" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="2" fill="#f8fafc">NITESH <tspan fill="url(#goldGrad)">SAINI</tspan></text>
+
+    <!-- Role Subtitle -->
+    <text x="75" y="234" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4.5" fill="#00e5ff">FULL STACK DEVELOPER</text>
+
+    <!-- Tagline -->
+    <text x="75" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="19.5" font-style="italic" fill="#e2e8f0">"Building Digital Experiences. Turning Ideas Into Reality."</text>
+
+    <!-- Animated Gradient Energy Bar -->
+    <rect x="75" y="304" width="540" height="3" rx="1.5" fill="#172d6b" />
+    <rect x="75" y="304" width="420" height="3" rx="1.5" fill="url(#cyanGold)" class="bar-pulse" />
+
+    <!-- Core Stack Micro-Summary -->
+    <text x="75" y="340" font-family="Consolas, 'Courier New', monospace" font-size="12.5" letter-spacing="1.6" fill="#94a3b8">REACT.JS  •  NODE.JS  •  EXPRESS.JS  •  MONGODB  •  PYTHON  •  JAVA</text>
+  </g>
+
+  <!-- Outer Luxury Frame & Precision Corner Reticles -->
+  <rect x="1.5" y="1.5" width="1197" height="387" rx="23" fill="none" stroke="url(#borderShimmer)" stroke-width="1.8" class="border-breathe" />
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M 24 14 H 52 M 14 24 V 52" stroke="#00e5ff" stroke-opacity="0.7" />
+    <path d="M 1176 14 H 1148 M 1186 24 V 52" stroke="#d4af37" stroke-opacity="0.7" />
+    <path d="M 24 376 H 52 M 14 366 V 338" stroke="#d4af37" stroke-opacity="0.7" />
+    <path d="M 1176 376 H 1148 M 1186 366 V 338" stroke="#00e5ff" stroke-opacity="0.7" />
+  </g>
 </svg>

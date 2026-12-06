@@ -1,8 +1,240 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-label="Technical skills: HTML5, CSS3, JavaScript, React.js, Java, Python, Git, GitHub and Visual Studio Code">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102a6b"/><stop offset="1" stop-color="#060d24"/></linearGradient><linearGradient id="gold"><stop stop-color="#d4af37"/><stop offset="1" stop-color="#00e5ff"/></linearGradient></defs><rect width="1200" height="490" rx="22" fill="#060d24"/><text x="600" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="5" fill="#d4af37">TECHNICAL SKILLS</text><path d="M380 84H820" stroke="url(#gold)" stroke-width="2"/>
-<g font-family="Arial,sans-serif" text-anchor="middle"><g fill="url(#bg)" stroke="#1e40af" stroke-width="2">
-<rect x="35" y="120" width="250" height="145" rx="20"/><rect x="320" y="120" width="250" height="145" rx="20"/><rect x="605" y="120" width="250" height="145" rx="20"/><rect x="890" y="120" width="275" height="145" rx="20"/>
-<rect x="175" y="300" width="250" height="145" rx="20"/><rect x="475" y="300" width="250" height="145" rx="20"/><rect x="775" y="300" width="250" height="145" rx="20"/></g>
-<g font-size="38" font-weight="bold" fill="#00e5ff"><text x="160" y="195">HTML5</text><text x="445" y="195">CSS3</text><text x="730" y="195">JS</text><text x="1027" y="195">REACT</text><text x="300" y="375">JAVA</text><text x="600" y="375">PYTHON</text><text x="900" y="375">GIT</text></g>
-<g font-size="18" fill="#f8fafc"><text x="160" y="235">Frontend</text><text x="445" y="235">Frontend</text><text x="730" y="235">Frontend</text><text x="1027" y="235">Frontend</text><text x="300" y="415">Language</text><text x="600" y="415">Language</text><text x="900" y="415">Version Control</text></g></g>
-<text x="600" y="474" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#d4af37">GITHUB  •  VISUAL STUDIO CODE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-label="Technical Skills: HTML5, CSS3, JavaScript, React.js, Node.js, Express.js, MongoDB, Java, Python, Git, GitHub, Visual Studio Code">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b1f" />
+      <stop offset="50%" stop-color="#081436" />
+      <stop offset="100%" stop-color="#060d24" />
+    </linearGradient>
+
+    <linearGradient id="tileGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102763" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#071230" stop-opacity="0.96" />
+    </linearGradient>
+
+    <linearGradient id="goldCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="50%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#d4af37" />
+    </linearGradient>
+
+    <linearGradient id="cyanAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00e5ff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .shim-1 { animation: shim 4.5s ease-in-out infinite 0s; }
+      .shim-2 { animation: shim 4.5s ease-in-out infinite 0.7s; }
+      .shim-3 { animation: shim 4.5s ease-in-out infinite 1.4s; }
+      .shim-4 { animation: shim 4.5s ease-in-out infinite 2.1s; }
+      .react-spin {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinReact 14s linear infinite;
+      }
+      @keyframes shim {
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes spinReact {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="570" rx="24" fill="url(#canvasBg)" stroke="#132963" stroke-width="1.5" />
+
+  <!-- Section Header -->
+  <text x="600" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="4.5" fill="#d4af37">CORE TECHNICAL STACK</text>
+  <text x="600" y="83" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5" letter-spacing="2.8" fill="#94a3b8">MERN STACK  •  AI/ML &amp; LANGUAGES  •  DEVELOPER TOOLING</text>
+  <rect x="360" y="99" width="480" height="2" rx="1" fill="url(#goldCyan)" />
+
+  <!-- ROW 1: HTML5 | CSS3 | JavaScript | React.js -->
+
+  <!-- 1. HTML5 -->
+  <g transform="translate(34, 128)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-1" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- HTML5 Shield Icon -->
+    <polygon points="31,28 53,28 51,51 42,54 33,51" fill="none" stroke="#d4af37" stroke-width="2" stroke-linejoin="round" />
+    <path d="M 37 35 H 47 L 46.5 40 H 37.5 L 38 45 L 42 46.5 L 46 45" fill="none" stroke="#00e5ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">FRONTEND</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">HTML5</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Semantic markup &amp; accessible structure</text>
+  </g>
+
+  <!-- 2. CSS3 -->
+  <g transform="translate(322, 128)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-2" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- CSS3 Shield Icon -->
+    <polygon points="31,28 53,28 51,51 42,54 33,51" fill="none" stroke="#00e5ff" stroke-width="2" stroke-linejoin="round" />
+    <path d="M 36 34 H 48 L 40 40 H 47 L 46 46 L 42 47.5 L 38 46" fill="none" stroke="#d4af37" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">FRONTEND</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">CSS3</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Modern Grid, Flexbox &amp; fluid UI</text>
+  </g>
+
+  <!-- 3. JavaScript -->
+  <g transform="translate(610, 128)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-3" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- JS Icon -->
+    <rect x="29" y="29" width="26" height="26" rx="5" fill="#d4af37" fill-opacity="0.16" stroke="#d4af37" stroke-width="1.6" />
+    <text x="42" y="48" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#f5dc84">JS</text>
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#f5dc84">LANGUAGE</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">JavaScript</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">ES6+, async flows &amp; interactive logic</text>
+  </g>
+
+  <!-- 4. React.js -->
+  <g transform="translate(898, 128)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-4" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- React Orbital Atom (outer group translates, inner group spins) -->
+    <g transform="translate(42, 42)">
+      <g class="react-spin">
+        <ellipse cx="0" cy="0" rx="14" ry="5.5" fill="none" stroke="#00e5ff" stroke-width="1.4" />
+        <ellipse cx="0" cy="0" rx="14" ry="5.5" fill="none" stroke="#00e5ff" stroke-width="1.4" transform="rotate(60)" />
+        <ellipse cx="0" cy="0" rx="14" ry="5.5" fill="none" stroke="#00e5ff" stroke-width="1.4" transform="rotate(120)" />
+        <circle cx="0" cy="0" r="2.6" fill="#d4af37" />
+      </g>
+    </g>
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">FRONTEND</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">React.js</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Reusable components &amp; modern SPA UI</text>
+  </g>
+
+  <!-- ROW 2: Node.js | Express.js | MongoDB | Python -->
+
+  <!-- 5. Node.js -->
+  <g transform="translate(34, 268)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-2" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- Node Hexagon Icon -->
+    <polygon points="42,27 54,34 54,49 42,56 30,49 30,34" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linejoin="round" />
+    <text x="42" y="46.5" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#d4af37">JS</text>
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">RUNTIME</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Node.js</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Event-driven backend &amp; server services</text>
+  </g>
+
+  <!-- 6. Express.js -->
+  <g transform="translate(322, 268)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-3" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- Express Icon -->
+    <circle cx="42" cy="42" r="13" fill="none" stroke="#1d4ed8" stroke-width="1.4" />
+    <text x="42" y="46.5" text-anchor="middle" font-family="Consolas, monospace" font-size="13.5" font-weight="700" fill="#f8fafc">ex</text>
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">BACKEND</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Express.js</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">RESTful APIs, routing &amp; middleware</text>
+  </g>
+
+  <!-- 7. MongoDB -->
+  <g transform="translate(610, 268)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-4" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- MongoDB Leaf Icon -->
+    <path d="M 42 27 C 48 34 49 44 42 53 C 35 44 36 34 42 27 Z" fill="#00e5ff" fill-opacity="0.2" stroke="#00e5ff" stroke-width="1.7" stroke-linejoin="round" />
+    <line x1="42" y1="33" x2="42" y2="57" stroke="#d4af37" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">DATABASE</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">MongoDB</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">NoSQL schemas &amp; document modeling</text>
+  </g>
+
+  <!-- 8. Python -->
+  <g transform="translate(898, 268)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-1" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- Python Dual-Curve Icon -->
+    <path d="M 35 39 V 33 C 35 30 37.5 29 42 29 C 46.5 29 49 30 49 33 V 39 H 40" fill="none" stroke="#00e5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 49 45 V 51 C 49 54 46.5 55 42 55 C 37.5 55 35 54 35 51 V 45 H 44" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="38.5" cy="33" r="1.4" fill="#f8fafc" />
+    <circle cx="45.5" cy="51" r="1.4" fill="#f8fafc" />
+    <rect x="156" y="15" width="94" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="203" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#f5dc84">AI/ML &amp; CORE</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Python</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">AI/ML exploration, scripting &amp; logic</text>
+  </g>
+
+  <!-- ROW 3: Java | Git | GitHub | Visual Studio Code -->
+
+  <!-- 9. Java -->
+  <g transform="translate(34, 408)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-3" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- Java Cup & Steam Icon -->
+    <path d="M 33 41 H 48 V 48 C 48 51.5 45 54 40.5 54 C 36 54 33 51.5 33 48 Z" fill="none" stroke="#d4af37" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M 48 42.5 H 51 C 52.5 42.5 53 44 53 45.5 C 53 47 52 48 50 48 H 48" fill="none" stroke="#d4af37" stroke-width="1.6" />
+    <path d="M 38 36 C 36 33.5 40 31.5 38 29 M 43 36 C 41 33.5 45 31.5 43 29" fill="none" stroke="#00e5ff" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#f5dc84">LANGUAGE</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Java</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Object-oriented design &amp; DSA</text>
+  </g>
+
+  <!-- 10. Git -->
+  <g transform="translate(322, 408)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-4" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- Git Branch Graph Icon -->
+    <line x1="36" y1="31" x2="36" y2="53" stroke="#00e5ff" stroke-width="2" stroke-linecap="round" />
+    <path d="M 36 38 C 43 38 48 41 48 47" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" />
+    <circle cx="36" cy="31" r="3" fill="#00e5ff" />
+    <circle cx="36" cy="53" r="3" fill="#00e5ff" />
+    <circle cx="48" cy="47" r="3" fill="#d4af37" />
+    <rect x="156" y="15" width="94" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="203" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">VERSION CTRL</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Git</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Branching, clean commits &amp; history</text>
+  </g>
+
+  <!-- 11. GitHub -->
+  <g transform="translate(610, 408)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-1" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- GitHub Emblem Icon -->
+    <circle cx="42" cy="42" r="13" fill="none" stroke="#f8fafc" stroke-width="1.7" />
+    <path d="M 35 37 L 36 31 L 40 34.5 Q 42 34 44 34.5 L 48 31 L 49 37 C 50.5 39 50.5 43 48 45.5 C 46.5 47 44.5 47.5 42 47.5 C 39.5 47.5 37.5 47 36 45.5 C 33.5 43 33.5 39 35 37 Z" fill="#00e5ff" fill-opacity="0.22" stroke="#00e5ff" stroke-width="1.4" stroke-linejoin="round" />
+    <path d="M 40 47.5 V 54 M 44 47.5 V 54" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round" />
+    <rect x="166" y="15" width="84" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="208" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#00e5ff">PLATFORM</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">GitHub</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Repositories, Actions &amp; collaboration</text>
+  </g>
+
+  <!-- 12. Visual Studio Code -->
+  <g transform="translate(898, 408)">
+    <rect width="268" height="122" rx="16" fill="url(#tileGlass)" stroke="#1d3d8f" stroke-width="1.4" />
+    <rect x="24" y="0.5" width="220" height="2" rx="1" fill="url(#cyanAccent)" class="shim-2" />
+    <rect x="18" y="18" width="48" height="48" rx="12" fill="#07122e" stroke="#1e40af" stroke-width="1.2" />
+    <!-- VS Code Ribbon Icon -->
+    <path d="M 31 37 L 47 29 L 52 31.5 V 52.5 L 47 55 L 31 47 L 47 34 V 50 L 31 37 Z" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linejoin="round" />
+    <rect x="180" y="15" width="70" height="20" rx="10" fill="#08163b" stroke="#1e40af" stroke-width="1" />
+    <text x="215" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10" font-weight="700" fill="#f5dc84">IDE</text>
+    <text x="80" y="59" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">VS Code</text>
+    <text x="20" y="99" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Visual Studio Code &amp; dev extensions</text>
+  </g>
+</svg>

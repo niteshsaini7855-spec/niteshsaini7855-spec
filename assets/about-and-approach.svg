@@ -1,6 +1,171 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="About Nitesh Saini and professional approach">
-<defs><linearGradient id="p" x2="1" y2="1"><stop stop-color="#102a6b"/><stop offset="1" stop-color="#060d24"/></linearGradient><linearGradient id="a"><stop stop-color="#d4af37"/><stop offset="1" stop-color="#00e5ff"/></linearGradient></defs><rect width="1200" height="470" rx="22" fill="#060d24"/>
-<rect x="22" y="22" width="555" height="426" rx="20" fill="url(#p)" stroke="#1e40af" stroke-width="2"/><rect x="600" y="22" width="578" height="426" rx="20" fill="url(#p)" stroke="#1e40af" stroke-width="2"/>
-<text x="58" y="83" font-family="Georgia,serif" font-size="30" font-weight="bold" letter-spacing="3" fill="#d4af37">ABOUT ME</text><path d="M58 103H535" stroke="url(#a)" stroke-width="2"/><text x="58" y="158" font-family="Arial,sans-serif" font-size="23" fill="#f8fafc"><tspan x="58" dy="0">A passionate Full Stack Developer</tspan><tspan x="58" dy="36">interested in building modern, responsive</tspan><tspan x="58" dy="36">and user-friendly web applications.</tspan><tspan x="58" dy="36">Focused on clean coding, creative</tspan><tspan x="58" dy="36">problem-solving and continuous</tspan><tspan x="58" dy="36">technical growth.</tspan></text>
-<text x="638" y="83" font-family="Georgia,serif" font-size="30" font-weight="bold" letter-spacing="2" fill="#d4af37">MY PROFESSIONAL APPROACH</text><path d="M638 103H1138" stroke="url(#a)" stroke-width="2"/>
-<g font-family="Arial,sans-serif" font-size="24" fill="#f8fafc"><g fill="#00e5ff"><circle cx="668" cy="160" r="8"/><circle cx="668" cy="220" r="8"/><circle cx="668" cy="280" r="8"/><circle cx="668" cy="340" r="8"/><circle cx="668" cy="400" r="8"/></g><text x="698" y="168">Modern Web Development</text><text x="698" y="228">Responsive UI Design</text><text x="698" y="288">Creative Problem Solving</text><text x="698" y="348">Clean &amp; Maintainable Code</text><text x="698" y="408">Continuous Learning</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="About Nitesh Saini and Professional Approach">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b1f" />
+      <stop offset="100%" stop-color="#060d24" />
+    </linearGradient>
+
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2359" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#081333" stop-opacity="0.96" />
+    </linearGradient>
+
+    <linearGradient id="rowGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#132b6b" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0a1840" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="60%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#0f2557" stop-opacity="0.2" />
+    </linearGradient>
+
+    <linearGradient id="borderLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#1e40af" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.45" />
+    </linearGradient>
+
+    <radialGradient id="softGlowL" cx="25%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="softGlowR" cx="80%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0" />
+    </radialGradient>
+
+    <style>
+      .node-1 { animation: nodePulse 4s ease-in-out infinite 0s; }
+      .node-2 { animation: nodePulse 4s ease-in-out infinite 0.8s; }
+      .node-3 { animation: nodePulse 4s ease-in-out infinite 1.6s; }
+      .node-4 { animation: nodePulse 4s ease-in-out infinite 2.4s; }
+      .node-5 { animation: nodePulse 4s ease-in-out infinite 3.2s; }
+      .spine-pulse {
+        stroke-dasharray: 24 220;
+        animation: spineFlow 4s linear infinite;
+      }
+      @keyframes nodePulse {
+        0%, 100% { fill: #00e5ff; opacity: 0.7; }
+        25% { fill: #f5dc84; opacity: 1; }
+      }
+      @keyframes spineFlow {
+        from { stroke-dashoffset: 244; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="470" rx="24" fill="url(#canvasBg)" stroke="#132963" stroke-width="1.5" />
+
+  <!-- LEFT CARD: ABOUT ME -->
+  <g>
+    <rect x="24" y="24" width="562" height="422" rx="20" fill="url(#cardGlass)" stroke="url(#borderLeft)" stroke-width="1.5" />
+    <rect x="24" y="24" width="562" height="422" rx="20" fill="url(#softGlowL)" />
+    <line x1="48" y1="25" x2="562" y2="25" stroke="#f8fafc" stroke-opacity="0.14" stroke-width="1" />
+
+    <!-- Header Icon (Code Brackets & User Node) -->
+    <g transform="translate(56, 54)" fill="none" stroke="#00e5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="32" height="32" rx="8" fill="#09163a" stroke="#1e40af" stroke-width="1.2" />
+      <path d="M 12 11 L 7 16 L 12 21" />
+      <path d="M 20 11 L 25 16 L 20 21" />
+      <line x1="17.5" y1="10" x2="14.5" y2="22" stroke="#d4af37" />
+    </g>
+
+    <text x="102" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="3" fill="#d4af37">ABOUT ME</text>
+    <rect x="56" y="100" width="494" height="2" rx="1" fill="url(#accentRule)" />
+
+    <!-- Narrative Body -->
+    <text x="56" y="150" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21.5" fill="#e2e8f0">
+      <tspan x="56" dy="0">A passionate <tspan fill="#00e5ff" font-weight="600">Full Stack Developer</tspan> interested</tspan>
+      <tspan x="56" dy="36">in building modern, responsive, and</tspan>
+      <tspan x="56" dy="36">user-friendly web applications.</tspan>
+      <tspan x="56" dy="46">Focused on <tspan fill="#f5dc84" font-weight="600">clean coding</tspan>, creative</tspan>
+      <tspan x="56" dy="36">problem-solving, and continuous</tspan>
+      <tspan x="56" dy="36">technical growth.</tspan>
+    </text>
+
+    <!-- Bottom Identity Metadata Pills -->
+    <g transform="translate(56, 376)">
+      <!-- Jaipur, India -->
+      <rect x="0" y="0" width="154" height="38" rx="12" fill="#09163a" stroke="#1e40af" stroke-width="1.2" />
+      <path d="M 22 11 C 18.5 11 16 13.7 16 17 C 16 21.5 22 27 22 27 C 22 27 28 21.5 28 17 C 28 13.7 25.5 11 22 11 Z" fill="none" stroke="#00e5ff" stroke-width="1.7" />
+      <circle cx="22" cy="17" r="2" fill="#d4af37" />
+      <text x="38" y="23.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Jaipur, India</text>
+
+      <!-- MERN Stack -->
+      <rect x="168" y="0" width="152" height="38" rx="12" fill="#09163a" stroke="#1e40af" stroke-width="1.2" />
+      <path d="M 186 12 L 195 16.5 L 186 21 L 177 16.5 Z" fill="none" stroke="#d4af37" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M 177 21 L 186 25.5 L 195 21" fill="none" stroke="#00e5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="206" y="23.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">MERN Stack</text>
+
+      <!-- AI/ML Enthusiast -->
+      <rect x="334" y="0" width="160" height="38" rx="12" fill="#09163a" stroke="#1e40af" stroke-width="1.2" />
+      <circle cx="354" cy="19" r="3" fill="#00e5ff" />
+      <circle cx="364" cy="13" r="2" fill="#d4af37" />
+      <circle cx="364" cy="25" r="2" fill="#d4af37" />
+      <line x1="356" y1="17.5" x2="362" y2="14" stroke="#00e5ff" stroke-width="1.3" />
+      <line x1="356" y1="20.5" x2="362" y2="24" stroke="#00e5ff" stroke-width="1.3" />
+      <text x="376" y="23.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">AI / ML Focus</text>
+    </g>
+  </g>
+
+  <!-- RIGHT CARD: PROFESSIONAL APPROACH -->
+  <g>
+    <rect x="614" y="24" width="562" height="422" rx="20" fill="url(#cardGlass)" stroke="url(#borderLeft)" stroke-width="1.5" />
+    <rect x="614" y="24" width="562" height="422" rx="20" fill="url(#softGlowR)" />
+    <line x1="638" y1="25" x2="1152" y2="25" stroke="#f8fafc" stroke-opacity="0.14" stroke-width="1" />
+
+    <!-- Header Icon (Precision Compass/Layers) -->
+    <g transform="translate(646, 54)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="32" height="32" rx="8" fill="#09163a" stroke="#1e40af" stroke-width="1.2" />
+      <polygon points="16,7 24,16 16,25 8,16" stroke="#d4af37" />
+      <circle cx="16" cy="16" r="2.5" fill="#00e5ff" stroke="none" />
+    </g>
+
+    <text x="692" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="2.2" fill="#d4af37">PROFESSIONAL APPROACH</text>
+    <rect x="646" y="100" width="498" height="2" rx="1" fill="url(#accentRule)" />
+
+    <!-- Connecting Vertical Telemetry Spine -->
+    <line x1="668" y1="154" x2="668" y2="394" stroke="#1e3a8a" stroke-width="2" />
+    <line x1="668" y1="154" x2="668" y2="394" stroke="#00e5ff" stroke-width="2" class="spine-pulse" />
+
+    <!-- Pillar 1 -->
+    <circle cx="668" cy="154" r="10" fill="#09163a" stroke="#1e40af" stroke-width="1.5" />
+    <circle cx="668" cy="154" r="5" class="node-1" />
+    <rect x="692" y="130" width="452" height="48" rx="12" fill="url(#rowGlass)" stroke="#1d3d8f" stroke-width="1" />
+    <text x="712" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f8fafc">Modern Web Development</text>
+    <text x="712" y="170" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">End-to-end MERN &amp; modern full-stack architectures</text>
+
+    <!-- Pillar 2 -->
+    <circle cx="668" cy="214" r="10" fill="#09163a" stroke="#1e40af" stroke-width="1.5" />
+    <circle cx="668" cy="214" r="5" class="node-2" />
+    <rect x="692" y="190" width="452" height="48" rx="12" fill="url(#rowGlass)" stroke="#1d3d8f" stroke-width="1" />
+    <text x="712" y="212" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f8fafc">Responsive UI Design</text>
+    <text x="712" y="230" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Fluid, accessible interfaces built for every screen</text>
+
+    <!-- Pillar 3 -->
+    <circle cx="668" cy="274" r="10" fill="#09163a" stroke="#1e40af" stroke-width="1.5" />
+    <circle cx="668" cy="274" r="5" class="node-3" />
+    <rect x="692" y="250" width="452" height="48" rx="12" fill="url(#rowGlass)" stroke="#1d3d8f" stroke-width="1" />
+    <text x="712" y="272" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f8fafc">Creative Problem Solving</text>
+    <text x="712" y="290" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Transforming ideas into intuitive engineering solutions</text>
+
+    <!-- Pillar 4 -->
+    <circle cx="668" cy="334" r="10" fill="#09163a" stroke="#1e40af" stroke-width="1.5" />
+    <circle cx="668" cy="334" r="5" class="node-4" />
+    <rect x="692" y="310" width="452" height="48" rx="12" fill="url(#rowGlass)" stroke="#1d3d8f" stroke-width="1" />
+    <text x="712" y="332" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f8fafc">Clean &amp; Maintainable Code</text>
+    <text x="712" y="350" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Readable, modular patterns crafted for longevity</text>
+
+    <!-- Pillar 5 -->
+    <circle cx="668" cy="394" r="10" fill="#09163a" stroke="#1e40af" stroke-width="1.5" />
+    <circle cx="668" cy="394" r="5" class="node-5" />
+    <rect x="692" y="370" width="452" height="48" rx="12" fill="url(#rowGlass)" stroke="#1d3d8f" stroke-width="1" />
+    <text x="712" y="392" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#f8fafc">Continuous Learning</text>
+    <text x="712" y="410" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Iterating with emerging AI/ML &amp; web technologies</text>
+  </g>
+</svg>
